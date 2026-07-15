@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Ejercicio 1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+
+<body>
+<h1>Calculadora de promedios</h1>
+
+
+<form method="post">
+    <label>Nota 1</label><br>
+    <input type="number" name="nota1"><br><br>
+
+    <label>Nota 2</label><br>
+    <input type="number" name="nota2"><br><br>
+
+    <label>Nota 3</label><br>
+    <input type="number" name="nota3"><br><br>
+
+    <label>Asistencia %</label><br>
+    <input type="number" name="asistencia"><br><br>
+
+    <button>calcular</button>
+
+</form>
+
+{% if promedio is not none %}
+    <h2>El promedio es: {{ promedio }}</h2>
+{% endif %}
+
+{% if resultado is not none %}
+    <h2> {{ resultado }}</h2>
+{% endif %}
+
+<br>
+<a href="/">Volver al menú</a>
+</body>
+</html>

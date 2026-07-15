@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+<body>
+<h1>Contador de letras</h1>
+<form method="post">
+    <label>Ingrese un nombre</label><br>
+    <input type="text" name="nombre1"><br><br>
+
+    <label>Ingrese otro nombre</label><br>
+    <input type="text" name="nombre2"><br><br>
+
+    <label>Ingrese un tercer nombre</label><br>
+    <input type="text" name="nombre3"><br><br>
+
+    <button>Calcular</button>
+
+</form>
+
+{% if resultado is not none %}
+    <h2>El nombre mas largo es {{ resultado }}</h2>
+    <h2>y tiene {{ letras }} letras</h2>
+{% endif %}
+
+
+<a href="/">Volver al menú</a>
+</body>
+</html>
